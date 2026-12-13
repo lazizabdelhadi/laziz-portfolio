@@ -1,0 +1,166 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #0b0b0d;
+  --color-charcoal: #171719;
+  --color-ivory: #f5f0e6;
+  --color-burgundy: #8b1e32;
+  --color-gold: #c8a96a;
+  --color-gold-light: #e4cc96;
+  --color-gold-dark: #8e703b;
+
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-display: var(--font-cinzel), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-obsidian: #0b0b0d;
+  --bg-charcoal: #171719;
+  --ink-ivory: #f5f0e6;
+  --accent-burgundy: #8b1e32;
+  --accent-gold: #c8a96a;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #0b0b0d;
+  color: #f5f0e6;
+}
+
+body {
+  background-color: #0b0b0d;
+  color: #f5f0e6;
+  font-family: var(--font-jakarta), system-ui, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: rgba(200, 169, 106, 0.28);
+  color: #f5f0e6;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0b0b0d;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(200, 169, 106, 0.25);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(200, 169, 106, 0.5);
+}
+
+/* Luxury Linen & Paper Micro-Texture */
+.paper-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.055'/%3E%3C/svg%3E");
+}
+
+.ivory-linen {
+  background-color: #f5f0e6;
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(200, 169, 106, 0.12), transparent 52%),
+    radial-gradient(circle at 82% 88%, rgba(139, 30, 50, 0.06), transparent 48%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(11, 11, 13, 0.015) 0px,
+      rgba(11, 11, 13, 0.015) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(11, 11, 13, 0.012) 0px,
+      rgba(11, 11, 13, 0.012) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+}
+
+.obsidian-stock {
+  background-color: #121215;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(200, 169, 106, 0.11), transparent 58%),
+    radial-gradient(circle at 85% 90%, rgba(139, 30, 50, 0.14), transparent 52%),
+    repeating-linear-gradient(
+      135deg,
+      rgba(200, 169, 106, 0.024) 0px,
+      rgba(200, 169, 106, 0.024) 1px,
+      transparent 1px,
+      transparent 9px
+    );
+}
+
+/* Engraved Gold Foil Gradient Text */
+.text-gold-foil {
+  background: linear-gradient(
+    135deg,
+    #f3e3bd 0%,
+    #c8a96a 32%,
+    #9f7e43 56%,
+    #e8d19e 78%,
+    #c8a96a 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Subtle Guilloche Diamond Lattice for Card Backs */
+.card-back-lattice {
+  background-color: #101013;
+  background-image:
+    radial-gradient(circle at 50% 50%, rgba(200, 169, 106, 0.16), transparent 68%),
+    repeating-linear-gradient(
+      45deg,
+      rgba(200, 169, 106, 0.09) 0px,
+      rgba(200, 169, 106, 0.09) 1px,
+      transparent 1px,
+      transparent 14px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(200, 169, 106, 0.09) 0px,
+      rgba(200, 169, 106, 0.09) 1px,
+      transparent 1px,
+      transparent 14px
+    );
+}
+
+/* 3D Card Helpers */
+.perspective-1600 {
+  perspective: 1600px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Accessibility focus styles */
+:focus-visible {
+  outline: 2px solid #c8a96a;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
